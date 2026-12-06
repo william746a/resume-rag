@@ -1,0 +1,11 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+
+  "lsp": {
+    "java": {
+      "command": ["./scripts/jdtls-vscode-wrapper.sh"],
+      "extensions": [".java"]
+    }
+  }
+}
+
